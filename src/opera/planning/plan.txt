@@ -1,0 +1,24 @@
+You are a strategic planning agent. Given a complex 
+multi-hop question, decompose it into a sequence of 
+simpler sub-goals with dependency modeling.
+
+Question: {question}
+
+Please generate a plan with the following JSON format:
+[
+  {
+    "subgoal_id": 1,
+    "subgoal": "First sub-question to answer",
+    "dependencies": []
+  },
+  {
+    "subgoal_id": 2, 
+    "subgoal": "Second sub-question using [entity from step 1]",
+    "dependencies": [1]
+  }
+]
+
+Requirements:
+- Use placeholder mechanism: [entity from step X] for dependencies
+- Each subgoal should be answerable with a small set of documents
+- Maintain logical flow and clear dependencies

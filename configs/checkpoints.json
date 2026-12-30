@@ -1,0 +1,43 @@
+{
+  "entrypoint": "opera.inference.run",
+  "policy": "conditional",
+  "models": {
+    "plan": {
+      "path": "weights/plan",
+      "shards": 4,
+      "index_sha256": "6f59cd2c7706d148a0ebe5f20922238df779cd96ab5c02ad110ba912193e89d3",
+      "served_as": "opera-plan"
+    },
+    "analysis": {
+      "path": "weights/analysis",
+      "shards": 4,
+      "index_sha256": "6f59cd2c7706d148a0ebe5f20922238df779cd96ab5c02ad110ba912193e89d3",
+      "served_as": "opera-analysis"
+    },
+    "rewrite": {
+      "path": "weights/rewrite",
+      "shards": 2,
+      "index_sha256": "78c3086e5f394846b04f0a5fa0b80631154b3cca314f9de91f03a73342dbd10a",
+      "served_as": "opera-rewrite"
+    }
+  },
+  "retrieval": {
+    "corpus_size": 1780294,
+    "index": "BGE-M3",
+    "reranker": "bge-reranker-v2-m3",
+    "candidates": 120,
+    "same_page_expansion": true,
+    "encoder_path": "weights/bge-m3",
+    "reranker_path": "weights/bge-reranker-v2-m3",
+    "corpus_sizes": {
+      "opera": 1780294,
+      "nq": 21015324,
+      "multihoprag": 609
+    }
+  },
+  "mode": "conditional",
+  "guard": "agreement",
+  "repair": "safe_bridge",
+  "compare": false,
+  "publisher_check": false
+}

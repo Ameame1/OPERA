@@ -1,0 +1,38 @@
+{
+  "multihoprag/faiss_index.bin": {
+    "bytes": 2494509,
+    "sha256": "639e369b21067e9115fdf00aa5e487325e7de552a565f6fde497da0f091b2c03"
+  },
+  "multihoprag/index_config.json": {
+    "bytes": 220,
+    "sha256": "758a7aa7ca147f7286a296ee2073d25aafe7b1b424a87c288a18b464573b6295"
+  },
+  "multihoprag/passages_metadata.jsonl": {
+    "bytes": 6646171,
+    "sha256": "039d87c3e8052fc69d2588932a688a74b0f3ef4800bbc5aae40e76318dc55386"
+  },
+  "nq/faiss_index.bin": {
+    "bytes": 86263699819,
+    "sha256": "5c94eb9822d4ab7974fe18f166e932f867526cc7660a6e5ff47cabeb48bdd2b7"
+  },
+  "nq/index_config.json": {
+    "bytes": 303,
+    "sha256": "8218c6fbc2690331cda8b44cf18c12b5a8c944d2304f78b50f6acf4f4a16cb01"
+  },
+  "nq/meta_offsets.npy": {
+    "bytes": 168122720,
+    "sha256": "deb02f3284dcfcfb4d05dfaf4bc42ddda732ac1ac351e1502e612ab3a6fe9aa0"
+  },
+  "nq/passages_metadata.jsonl": {
+    "bytes": 14291130152,
+    "sha256": "1992b7ceb62ec7ea51db5b946f416c67bf08762d8d5a76f8ee5ad43b4de6f6db"
+  },
+  "opera/opera_corpus.index": {
+    "bytes": 7292084269,
+    "sha256": "0a2ea20f40ee4654c2a7ab8e94084467e411629b300cd33ab6e71237aad07cc3"
+  },
+  "opera/opera_corpus.meta": {
+    "bytes": 412567527,
+    "sha256": "947da7c872a7f453ebf36bf407db7a8117d711a0566745126665dda8aca43faa"
+  }
+}

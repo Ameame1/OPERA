@@ -1,0 +1,31 @@
+{
+  "checkpoints": {
+    "plan": "weights/plan",
+    "analysis": "weights/analysis",
+    "rewrite": "weights/rewrite"
+  },
+  "config": {
+    "analysis_max_tokens": 512,
+    "direct_answer_fallback": false,
+    "final_max_tokens": 256,
+    "final_synthesis": true,
+    "include_original_query": true,
+    "max_dependency_queries": 4,
+    "max_doc_chars": 1500,
+    "max_docs_in_prompt": 15,
+    "max_rewrites": 2,
+    "max_steps": 6,
+    "multi_query_dependencies": true,
+    "plan_max_tokens": 512,
+    "rewrite_max_tokens": 256,
+    "stop_on_step_failure": false,
+    "temperature": 0.0,
+    "top_k": 5,
+    "top_k_schedule": [
+      5,
+      10,
+      15
+    ],
+    "top_p": 1.0
+  }
+}

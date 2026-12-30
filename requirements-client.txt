@@ -1,0 +1,3 @@
+# For inference against running local services
+requests>=2.31,<3
+numpy>=1.26,<3
